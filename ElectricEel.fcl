@@ -1,0 +1,87 @@
+FUNCTION_BLOCK
+
+VAR_INPUT
+	eel_health	REAL; (* RANGE(0 .. 100) *)
+	player_health 	REAL; (* RANGE(0 .. 100) *)
+	radius REAL; (* RANGE(0 .. 10000) *)
+END_VAR
+
+VAR_OUTPUT
+	current_state 	REAL; (* RANGE(0 .. 3) *)
+END_VAR
+
+FUZZIFY radius
+	TERM Close := (0,0) (0,1) (100,1) (100,0);
+	TERM Medium := (100,0) (100,1) (400,1) (400,0);
+	TERM Far := (400,0) (400,1) (10000,1) (10000,0);
+END_FUZZIFY
+
+FUZZIFY eel_health
+	TERM Dead := (0,0) (0,1) (1,0);
+	TERM Low_health := (1,0) (1,1) (19,1) (20,0);
+	TERM Mid_health := (20,0) (20,1) (79,1) (80,0);
+	TERM High_health := (80,0) (80,1) (100,1) (100,0);
+END_FUZZIFY
+
+FUZZIFY player_health
+	TERM Near_death := (0,0) (0,1) (39,1) (40,0);
+	TERM Mid_health := (40,0) (40,1) (79,1) (80,0);
+	TERM High_health := (80,0) (80,1) (100,1) (100,0);
+END_FUZZIFY
+
+FUZZIFY current_state
+	TERM Attack := 1;
+	TERM Patrol := 2;
+	TERM Deceased := 3;
+	TERM Chase := 0;
+END_FUZZIFY
+
+DEFUZZIFY current_state
+	METHOD: MOM;
+END_DEFUZZIFY
+
+RULEBLOCK first
+	AND:MIN;
+	ACCU:MAX;
+RULE 0: IF (eel_health IS Dead AND player_health IS Near_death AND radius IS Close) THEN (current_state IS Deceased);
+RULE 1: IF (eel_health IS Dead AND player_health IS Mid_health AND radius IS Close) THEN (current_state IS Deceased);
+RULE 2: IF (eel_health IS Dead AND player_health IS High_health AND radius IS Close) THEN (current_state IS Deceased);
+RULE 3: IF (eel_health IS Dead AND player_health IS Near_death AND radius IS Medium) THEN (current_state IS Deceased);
+RULE 4: IF (eel_health IS Dead AND player_health IS Mid_health AND radius IS Medium) THEN (current_state IS Deceased);
+RULE 5: IF (eel_health IS Dead AND player_health IS High_health AND radius IS Medium) THEN (current_state IS Deceased)
+RULE 6: IF (eel_health IS Dead AND player_health IS Near_death AND radius IS Far) THEN (current_state IS Deceased);
+RULE 7: IF (eel_health IS Dead AND player_health IS Mid_health AND radius IS Far) THEN (current_state IS Deceased);
+RULE 8: IF (eel_health IS Dead AND player_health IS High_health AND radius IS Far) THEN (current_state IS Deceased);
+RULE 9: IF (eel_health IS Low_health AND player_health IS Near_death AND radius IS Far) THEN (current_state IS Patrol);
+RULE 10: IF (eel_health IS Low_health AND player_health IS Mid_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 11: IF (eel_health IS Low_health AND player_health IS High_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 12: IF (eel_health IS Low_health AND player_health IS Near_death AND radius IS Medium) THEN (current_state IS Chase);
+RULE 13: IF (eel_health IS Low_health AND player_health IS Mid_health AND radius IS Medium) THEN (current_state IS Chase);
+RULE 14: IF (eel_health IS Low_health AND player_health IS High_health AND radius IS Medium) THEN (current_state IS Chase);
+RULE 15: IF (eel_health IS Low_health AND player_health IS Near_death AND radius IS Close) THEN (current_state IS Attack);
+RULE 16: IF (eel_health IS Low_health AND player_health IS Mid_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 17: IF (eel_health IS Low_health AND player_health IS High_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 18: IF (eel_health IS Mid_health AND player_health IS Near_death AND radius IS Far) THEN (current_state IS Patrol);
+RULE 19: IF (eel_health IS Mid_health AND player_health IS Mid_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 20: IF (eel_health IS Mid_health AND player_health IS High_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 18: IF (eel_health IS Mid_health AND player_health IS Near_death AND radius IS Medium) THEN (current_state IS Chase);
+RULE 19: IF (eel_health IS Mid_health AND player_health IS Mid_health AND radius IS Medium) THEN (current_state IS Chase);
+RULE 20: IF (eel_health IS Mid_health AND player_health IS High_health AND radius IS Medium) THEN (current_state IS Chase)
+RULE 21: IF (eel_health IS Mid_health AND player_health IS Near_death AND radius IS Close) THEN (current_state IS Attack);
+RULE 22: IF (eel_health IS Mid_health AND player_health IS Mid_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 23: IF (eel_health IS Mid_health AND player_health IS High_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 24: IF (eel_health IS Mid_health AND player_health IS Near_death AND radius IS Medium) THEN (current_state IS Chase);
+RULE 25: IF (eel_health IS Mid_health AND player_health IS Mid_health AND radius IS Medium) THEN (current_state IS Chase);
+RULE 26: IF (eel_health IS Mid_health AND player_health IS High_health AND radius IS Medium) THEN (current_state IS Chase);
+RULE 27: IF (eel_health IS High_health AND player_health IS Near_death AND radius IS Far) THEN (current_state IS Patrol);
+RULE 28: IF (eel_health IS High_health AND player_health IS Mid_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 29: IF (eel_health IS High_health AND player_health IS High_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 30: IF (eel_health IS High_health AND player_health IS Near_death AND radius IS Medium) THEN (current_state IS Chase);
+RULE 31: IF (eel_health IS High_health AND player_health IS Mid_health AND radius IS Medium) THEN (current_state IS Chase);
+RULE 32: IF (eel_health IS High_health AND player_health IS High_health AND radius IS Medium) THEN (current_state IS Chase);
+RULE 33: IF (eel_health IS High_health AND player_health IS Near_death AND radius IS Close) THEN (current_state IS Attack);
+RULE 34: IF (eel_health IS High_health AND player_health IS Mid_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 35: IF (eel_health IS High_health AND player_health IS High_health AND radius IS Close) THEN (current_state IS Attack);
+END_RULEBLOCK
+
+END_FUNCTION_BLOCK

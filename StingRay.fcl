@@ -1,0 +1,78 @@
+FUNCTION_BLOCK
+
+VAR_INPUT
+	drone_health	REAL; (* RANGE(0 .. 100) *)
+	player_health 	REAL; (* RANGE(0 .. 100) *)
+	radius REAL; (* RANGE(0 .. 10000) *)
+END_VAR
+
+VAR_OUTPUT
+	current_state 	REAL; (* RANGE(0 .. 3) *)
+END_VAR
+
+FUZZIFY radius
+	TERM Close := (0,0) (0,1) (1000,1) (1000,0);
+	TERM Far := (1000,0) (1000,1) (10000,1) (10000,0);
+END_FUZZIFY
+
+FUZZIFY drone_health
+	TERM Dead := (0,0) (0,1) (1,0);
+	TERM Low_health := (1,0) (1,1) (19,1) (20,0);
+	TERM Mid_health := (20,0) (20,1) (79,1) (80,0);
+	TERM High_health := (80,0) (80,1) (100,1) (100,0);
+END_FUZZIFY
+
+FUZZIFY player_health
+	TERM Near_death := (0,0) (0,1) (39,1) (40,0);
+	TERM Mid_health := (40,0) (40,1) (79,1) (80,0);
+	TERM High_health := (80,0) (80,1) (100,1) (100,0);
+END_FUZZIFY
+
+FUZZIFY current_state
+	TERM Attack := 1;
+	TERM Patrol := 2;
+	TERM Deceased := 3;
+END_FUZZIFY
+
+DEFUZZIFY current_state
+	METHOD: MOM;
+END_DEFUZZIFY
+
+RULEBLOCK first
+	AND:MIN;
+	ACCU:MAX;
+RULE 0: IF (drone_health IS Dead AND player_health IS Dead AND radius IS Far) THEN (current_state IS Deceased);
+RULE 1: IF (drone_health IS Dead AND player_health IS Dead AND radius IS Close) THEN (current_state IS Deceased);
+RULE 2: IF (drone_health IS Dead AND player_health IS Near_death AND radius IS Close) THEN (current_state IS Deceased);
+RULE 3: IF (drone_health IS Dead AND player_health IS Mid_health AND radius IS Close) THEN (current_state IS Deceased);
+RULE 4: IF (drone_health IS Dead AND player_health IS High_health AND radius IS Close) THEN (current_state IS Deceased);
+RULE 5: IF (drone_health IS Dead AND player_health IS Near_death AND radius IS Far) THEN (current_state IS Deceased);
+RULE 6: IF (drone_health IS Dead AND player_health IS Mid_health AND radius IS Far) THEN (current_state IS Deceased);
+RULE 7: IF (drone_health IS Dead AND player_health IS High_health AND radius IS Far) THEN (current_state IS Deceased);
+RULE 8: IF (drone_health IS Low_health AND player_health IS Near_death AND radius IS Far) THEN (current_state IS Patrol);
+RULE 9: IF (drone_health IS Low_health AND player_health IS Mid_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 10: IF (drone_health IS Low_health AND player_health IS High_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 11: IF (drone_health IS Low_health AND player_health IS Dead AND radius IS Far) THEN (current_state IS Patrol);
+RULE 12: IF (drone_health IS Low_health AND player_health IS Near_death AND radius IS Close) THEN (current_state IS Attack);
+RULE 13: IF (drone_health IS Low_health AND player_health IS Mid_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 14: IF (drone_health IS Low_health AND player_health IS High_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 15: IF (drone_health IS Low_health AND player_health IS Dead AND radius IS Close) THEN (current_state IS Attack);
+RULE 16: IF (drone_health IS Mid_health AND player_health IS Near_death AND radius IS Far) THEN (current_state IS Patrol);
+RULE 17: IF (drone_health IS Mid_health AND player_health IS Mid_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 18: IF (drone_health IS Mid_health AND player_health IS High_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 19: IF (drone_health IS Mid_health AND player_health IS Dead AND radius IS Far) THEN (current_state IS Patrol);
+RULE 20: IF (drone_health IS Mid_health AND player_health IS Near_death AND radius IS Close) THEN (current_state IS Attack);
+RULE 21: IF (drone_health IS Mid_health AND player_health IS Mid_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 22: IF (drone_health IS Mid_health AND player_health IS High_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 23: IF (drone_health IS Mid_health AND player_health IS Dead AND radius IS Close) THEN (current_state IS Attack);
+RULE 16: IF (drone_health IS High_health AND player_health IS Near_death AND radius IS Far) THEN (current_state IS Patrol);
+RULE 17: IF (drone_health IS High_health AND player_health IS Mid_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 18: IF (drone_health IS High_health AND player_health IS High_health AND radius IS Far) THEN (current_state IS Patrol);
+RULE 19: IF (drone_health IS High_health AND player_health IS Dead AND radius IS Far) THEN (current_state IS Patrol);
+RULE 20: IF (drone_health IS High_health AND player_health IS Near_death AND radius IS Close) THEN (current_state IS Attack);
+RULE 21: IF (drone_health IS High_health AND player_health IS Mid_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 22: IF (drone_health IS High_health AND player_health IS High_health AND radius IS Close) THEN (current_state IS Attack);
+RULE 23: IF (drone_health IS High_health AND player_health IS Dead AND radius IS Close) THEN (current_state IS Attack);
+END_RULEBLOCK
+
+END_FUNCTION_BLOCK

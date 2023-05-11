@@ -1,0 +1,919 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E47FB0D1-FA3F-41FD-B9B5-5A7F4CD7C5A0}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectName>SubCore</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC71.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.30319.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Debug\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</LinkIncremental>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Release\</IntDir>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</LinkIncremental>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">C:\Program Files\Microsoft SDKs\Windows\v7.0A\Include;$(ProjectDir)SDL-1.2.14\include;$(IncludePath)</IncludePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">C:\Program Files\Microsoft SDKs\Windows\v7.0A\Lib;$(ProjectDir)SDL-1.2.14\lib;$(LibraryPath)</LibraryPath>
+    <IncludePath Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)SDL-1.2.14\include;$(IncludePath)</IncludePath>
+    <LibraryPath Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(ProjectDir)SDL-1.2.14\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <EnableEnhancedInstructionSet>StreamingSIMDExtensions</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>SDL_ffmpeg.lib;sdl.lib;sdlmain.lib;sdl_image.lib;sdl_ttf.lib;sdl_mixer.lib;ffllapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(OutDir)Subcore.exe</OutputFile>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)VGD128_Week9.pdb</ProgramDatabaseFile>
+      <SubSystem>Console</SubSystem>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention>
+      </DataExecutionPrevention>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;WIN32;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <PrecompiledHeader>
+      </PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <FavorSizeOrSpeed>Speed</FavorSizeOrSpeed>
+      <EnableEnhancedInstructionSet>StreamingSIMDExtensions</EnableEnhancedInstructionSet>
+      <FloatingPointModel>Fast</FloatingPointModel>
+    </ClCompile>
+    <Link>
+      <OutputFile>$(OutDir)SubCore.exe</OutputFile>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <DataExecutionPrevention>
+      </DataExecutionPrevention>
+      <TargetMachine>MachineX86</TargetMachine>
+      <AdditionalDependencies>SDL_ffmpeg.lib;sdl.lib;sdlmain.lib;sdl_image.lib;sdl_ttf.lib;sdl_mixer.lib;ffllapi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AStar.cpp" />
+    <ClCompile Include="ChatSystem.cpp" />
+    <ClCompile Include="collider.cpp" />
+    <ClCompile Include="CollisionDetection.cpp" />
+    <ClCompile Include="current.cpp" />
+    <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="flashlight.cpp" />
+    <ClCompile Include="framecounter.cpp" />
+    <ClCompile Include="MiniMap.cpp" />
+    <ClCompile Include="NPCTracker.cpp" />
+    <ClCompile Include="sdlffmovie.cpp" />
+    <ClCompile Include="sdlfont.cpp" />
+    <ClCompile Include="sdlmovie.cpp" />
+    <ClCompile Include="sdlslide.cpp" />
+    <ClCompile Include="subcoregame.cpp" />
+    <ClCompile Include="Items.cpp" />
+    <ClCompile Include="menu.cpp" />
+    <ClCompile Include="Particle.cpp" />
+    <ClCompile Include="sdlmusic.cpp" />
+    <ClCompile Include="sdlsound.cpp" />
+    <ClCompile Include="SubCoreHUD.cpp" />
+    <ClCompile Include="subcoremap.cpp" />
+    <ClCompile Include="SubCoreMiniMap.cpp" />
+    <ClCompile Include="Sprite.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Submarine.cpp" />
+    <ClCompile Include="submotion.cpp" />
+    <ClCompile Include="subWeapons.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AStar.h" />
+    <ClInclude Include="ChatSystem.h" />
+    <ClInclude Include="collider.h" />
+    <ClInclude Include="CollisionDetection.h" />
+    <ClInclude Include="current.h" />
+    <ClInclude Include="DebugEngine.h" />
+    <ClInclude Include="Definitions.h" />
+    <ClInclude Include="Enemy.h" />
+    <ClInclude Include="flashlight.h" />
+    <ClInclude Include="framecounter.h" />
+    <ClInclude Include="main.h" />
+    <ClInclude Include="MiniMap.h" />
+    <ClInclude Include="NPCTracker.h" />
+    <ClInclude Include="sdlffmovie.h" />
+    <ClInclude Include="sdlfont.h" />
+    <ClInclude Include="sdlmovie.h" />
+    <ClInclude Include="sdlslide.h" />
+    <ClInclude Include="subcoregame.h" />
+    <ClInclude Include="Items.h" />
+    <ClInclude Include="menu.h" />
+    <ClInclude Include="Particle.h" />
+    <ClInclude Include="sdlmusic.h" />
+    <ClInclude Include="sdlsound.h" />
+    <ClInclude Include="SubCoreHUD.h" />
+    <ClInclude Include="subcoremap.h" />
+    <ClInclude Include="SubCoreMiniMap.h" />
+    <ClInclude Include="Sprite.h" />
+    <ClInclude Include="Submarine.h" />
+    <ClInclude Include="submotion.h" />
+    <ClInclude Include="subWeapons.h" />
+    <ClInclude Include="UndirectedGraph.h" />
+    <ClInclude Include="Vector2D.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="avcodec-52.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="avformat-52.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="avutil-49.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="ElectricEel.fcl">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="ffllapi.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ANGLER.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\bubble.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Coreshaft.scmp">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\cross.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\dot.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\DRONE.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ElectricEel.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightCenter.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightDown.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightLeft.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightRight.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightUp.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_000.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_015.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_030.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_045.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_060.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_075.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_090.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_105.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_120.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_135.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_150.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_165.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_180.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_195.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_210.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_225.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_240.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_255.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_270.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_285.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_300.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_315.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_330.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_345.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\JELLY.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\laser frame table.ods">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\laserdrill.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\laser_indices.jpg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\laser_indices2.jpg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\LevelBackground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\mapregion.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_CoreShaft_Map.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_DeepCave_Map.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_DeepsVille_Map.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_Forest_Map.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_ProcessingFacility_Map.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_ShadowReef_Map.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_CoreShaft_Missions.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_DeepCave_Missions.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_DeepsVille_Missions.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_Forest_Missions.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_ProcessingFacility_Missions.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_ShadowReef_Missions.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_ART_MScreen_Background.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_EXIT_COLD.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_EXIT_HOT.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_EXTRA_COLD.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_EXTRA_HOT.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_MAINMENU_COLD.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_MAINMENU_HOT.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_RESTART_COLD.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_RESTART_HOT.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_RESUME_COLD.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_RESUME_HOT.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_START_COLD.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_BTN_START_HOT.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_MNU_GameBakcground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Menus\SC_MNU_TitleBakcground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels1.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels10.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels11.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels12.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels13.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels14.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels2.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels3.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels4.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels5.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels6.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels7.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels8.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels9.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\mission2\SC_ART_ChatPannels1.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\mission2\SC_ART_ChatPannels2.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\mission2\SC_ART_ChatPannels3.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\mission2\SC_ART_ChatPannels4.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels1.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels2.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels3.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels4.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels5.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission4\SC_ART_ChatPannels1.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission4\SC_ART_ChatPannels2.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission4\SC_ART_ChatPannels3.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission4\SC_ART_ChatPannels4.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission5\SC_ART_ChatPannels1.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission5\SC_ART_ChatPannels2.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels1.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels2.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels3.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels4.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels5.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels6.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels7.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\New Text Document.txt">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\plasmaball.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\player_start.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\rock.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\rock1.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\rock2.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\rock3.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_01.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_02.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_03.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_04.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_05.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_06.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_07.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_08.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_09.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Civilian.PNG">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_CrystleDeposit.PNG">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_ElectricEelspritesheet.PNG">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_HpPack.PNG">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_HudPowerBar.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Hud_Civilian.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Hud_Crystal.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Hud_Fish.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Hud_Generator.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Hud_LaserDrill.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Hud_Ore.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Hud_Sign.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Minespritesheet.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Minespritesheet.psd">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_OreDeposit.PNG">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_PirateShip.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_PixelHypeLogo.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_PlasmaBall.PNG">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_RaySprite.PNG">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_SonicBoom.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_Sprite_SonicBoom Info.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_ART_StingRay.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_CIN_Opening.mpeg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_CoreShaft_BackGround.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_CoreShaft_ForeGround.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_CoreShaft_MidGround.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\SC_ART_Deepsville_powernode.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\SC_ART_Deepsville_signL.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\SC_ART_Deepsville_signR.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\SC_ART_sign.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\VGDc_SC_ART_GateFullClosed_damaged.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\VGDc_SC_ART_Gateopen_1.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\VGDc_SC_ART_Gateopen_2.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_fish.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_FnlBsGunTurns_delete.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_HudLaser.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_HudSonic.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_Laser-01.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_Pulse-01.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_SubExplosion.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_SubTurns_V2.PNG">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\SC_SPRITE_Turret.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\sonic_boom_ref.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\spark.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\sub.ico">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Images\surge.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="jpeg.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="libfreetype-6.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="libogg-0.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="libpng12-0.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="libpng13.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="libtiff-3.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="libvorbis-0.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="libvorbisfile-3.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_CoreShaft.scmp">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_CoreShaft_BackGround.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_CoreShaft_Forground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_CoreShaft_MidGround.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepCave.scmp">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepCave_Background.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepCave_Forground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepCave_Midground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_Deepsville.scmp">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepsVille_Background.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepsVille_Forground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepsVille_Midground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_Forest_Background.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_Forest_Forground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_Forest_Midground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_Forrest.scmp">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_ProcessingFacility.scmp">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_ProcessingFacility_Forground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_ProcessingFacility_Midground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_ShadowReef.scmp">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_ShadowReef_Background.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_ShadowReef_Forground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="maps\SC_LEVEL_ShadowReef_Midground.png">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="mikmod.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Movies\SC_CIN_Final.mpeg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_CoreShaft.mpeg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_DeepCave.mpeg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_Forest.mpeg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_ProcessingFacility.mpeg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_ShadowReef.mpeg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Movies\SC_CIN_Opening.mpeg">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Roamingdrone.fcl">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="SDL.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="SDL_ffmpeg.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="SDL_image.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="SDL_mixer.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="SDL_ttf.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="smpeg.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\collision4.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\CoreShaft_TNL_FNL.mp3">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\Deepsville_TNL_FNL2.mp3">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\laser.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\ProcessingFacility_TNL_FNL.mp3">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUDIO_Laser_CPollard_FNL.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_AnglerDeath.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_Boost.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_Bubblevent.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_Electricity.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_EnemyDeath.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_GlassBreak.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_Impact.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_ItemAcquired.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_PirateShipEngine.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_RocksFalling.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_Scan.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_SFX_UnderwaterExplosion_16bit.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_ShipCreaking.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_SonicCannon.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_TNL_DeepCave.mp3">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_AUD_TNL_UnderReef.mp3">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_SFX_Coin.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_SFX_HEAL.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\SC_SFX_SONAR.wav">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Sounds\Shadowreef_TNL_FNL.mp3">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="StingRay.fcl">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="swscale-0.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="zlib1.dll">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

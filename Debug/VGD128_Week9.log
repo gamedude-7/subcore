@@ -1,0 +1,55 @@
+﻿Build started 09/05/2011 7:53:50 AM.
+     1>Project "C:\Users\Jason\Desktop\subcore\SC_PRO_Beta_2.3\VGD128_Week9.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Creating "Debug\SubCore.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Ot /Oy- /D _CRT_SECURE_NO_WARNINGS /D WIN32 /D _DEBUG /D _CONSOLE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm /EHsc /RTC1 /MDd /GS /arch:SSE /fp:fast /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt main.cpp subcoregame.cpp
+         subcoregame.cpp
+         main.cpp
+         Generating Code...
+       ManifestResourceCompile:
+         All outputs are up-to-date.
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"Debug\Subcore.exe" /INCREMENTAL /NOLOGO SDL_ffmpeg.lib sdl.lib sdlmain.lib sdl_image.lib sdl_ttf.lib sdl_mixer.lib ffllapi.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"Debug\SubCore.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"Debug\VGD128_Week9.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE:NO /IMPLIB:"Debug\SubCore.lib" /MACHINE:X86 Debug\SubCore.exe.embed.manifest.res
+         Debug\AStar.obj
+         Debug\ChatSystem.obj
+         Debug\collider.obj
+         Debug\CollisionDetection.obj
+         Debug\current.obj
+         Debug\Enemy.obj
+         Debug\flashlight.obj
+         Debug\framecounter.obj
+         Debug\MiniMap.obj
+         Debug\NPCTracker.obj
+         Debug\sdlffmovie.obj
+         Debug\sdlfont.obj
+         Debug\sdlmovie.obj
+         Debug\sdlslide.obj
+         Debug\subcoregame.obj
+         Debug\Items.obj
+         Debug\menu.obj
+         Debug\Particle.obj
+         Debug\sdlmusic.obj
+         Debug\sdlsound.obj
+         Debug\SubCoreHUD.obj
+         Debug\subcoremap.obj
+         Debug\SubCoreMiniMap.obj
+         Debug\Sprite.obj
+         Debug\main.obj
+         Debug\Submarine.obj
+         Debug\submotion.obj
+         Debug\subWeapons.obj
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /out:"Debug\SubCore.exe.embed.manifest" /manifest Debug\SubCore.exe.intermediate.manifest
+         All outputs are up-to-date.
+       LinkEmbedManifest:
+         All outputs are up-to-date.
+         VGD128_Week9.vcxproj -> C:\Users\Jason\Desktop\subcore\SC_PRO_Beta_2.3\Debug\SubCore.exe
+       FinalizeBuildStatus:
+         Deleting file "Debug\SubCore.unsuccessfulbuild".
+         Touching "Debug\SubCore.lastbuildstate".
+     1>Done Building Project "C:\Users\Jason\Desktop\subcore\SC_PRO_Beta_2.3\VGD128_Week9.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:05.63

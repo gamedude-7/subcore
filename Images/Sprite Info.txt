@@ -1,0 +1,8 @@
+SC_SPRITE_SubExplosion
+15 frames
+240x240 px
+
+SC_SPRITE_SubTurns
+7 frames tall
+15 frames wide
+120x120 px

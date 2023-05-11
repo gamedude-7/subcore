@@ -1,0 +1,88 @@
+﻿Build started 08/08/2011 11:24:45 PM.
+     1>Project "C:\gamedev\SC_PRO_Beta_2.6\VGD128_Week9.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Creating "Release\SubCore.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /Zi /nologo /W3 /WX- /O2 /Oi /Ot /Oy- /D _CRT_SECURE_NO_WARNINGS /D WIN32 /D _CONSOLE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS /arch:SSE /fp:fast /Zc:wchar_t /Zc:forScope /Fo"Release\\" /Fd"Release\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt AStar.cpp ChatSystem.cpp collider.cpp CollisionDetection.cpp current.cpp Enemy.cpp flashlight.cpp framecounter.cpp MiniMap.cpp NPCTracker.cpp sdlffmovie.cpp sdlfont.cpp sdlmovie.cpp sdlslide.cpp subcoregame.cpp Items.cpp menu.cpp Particle.cpp sdlmusic.cpp sdlsound.cpp SubCoreHUD.cpp subcoremap.cpp SubCoreMiniMap.cpp Sprite.cpp main.cpp Submarine.cpp submotion.cpp subWeapons.cpp
+         AStar.cpp
+     1>AStar.cpp : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         ChatSystem.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         collider.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         CollisionDetection.cpp
+         current.cpp
+         Enemy.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         flashlight.cpp
+         framecounter.cpp
+         MiniMap.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         NPCTracker.cpp
+         sdlffmovie.cpp
+         sdlfont.cpp
+         sdlmovie.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         sdlslide.cpp
+         subcoregame.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         Items.cpp
+         menu.cpp
+         Particle.cpp
+         sdlmusic.cpp
+         sdlsound.cpp
+         Generating Code...
+         Compiling...
+         SubCoreHUD.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         subcoremap.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         SubCoreMiniMap.cpp
+         Sprite.cpp
+         main.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         Submarine.cpp
+         submotion.cpp
+     1>c:\gamedev\sc_pro_beta_2.6\FFLLAPI.h : warning C4819: The file contains a character that cannot be represented in the current code page (949). Save the file in Unicode format to prevent data loss
+         subWeapons.cpp
+         Generating Code...
+       Link:
+         c:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"Release\SubCore.exe" /INCREMENTAL:NO /NOLOGO SDL_ffmpeg.lib sdl.lib sdlmain.lib sdl_image.lib sdl_ttf.lib sdl_mixer.lib ffllapi.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"Release\SubCore.exe.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\gamedev\SC_PRO_Beta_2.6\Release\SubCore.pdb" /SUBSYSTEM:WINDOWS /OPT:REF /OPT:ICF /TLBID:1 /DYNAMICBASE:NO /IMPLIB:"Release\SubCore.lib" /MACHINE:X86 Release\AStar.obj
+         Release\ChatSystem.obj
+         Release\collider.obj
+         Release\CollisionDetection.obj
+         Release\current.obj
+         Release\Enemy.obj
+         Release\flashlight.obj
+         Release\framecounter.obj
+         Release\MiniMap.obj
+         Release\NPCTracker.obj
+         Release\sdlffmovie.obj
+         Release\sdlfont.obj
+         Release\sdlmovie.obj
+         Release\sdlslide.obj
+         Release\subcoregame.obj
+         Release\Items.obj
+         Release\menu.obj
+         Release\Particle.obj
+         Release\sdlmusic.obj
+         Release\sdlsound.obj
+         Release\SubCoreHUD.obj
+         Release\subcoremap.obj
+         Release\SubCoreMiniMap.obj
+         Release\Sprite.obj
+         Release\main.obj
+         Release\Submarine.obj
+         Release\submotion.obj
+         Release\subWeapons.obj
+         VGD128_Week9.vcxproj -> C:\gamedev\SC_PRO_Beta_2.6\Release\SubCore.exe
+       Manifest:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\mt.exe /nologo /verbose /outputresource:"Release\SubCore.exe;#1" /manifest Release\SubCore.exe.intermediate.manifest
+       FinalizeBuildStatus:
+         Deleting file "Release\SubCore.unsuccessfulbuild".
+         Touching "Release\SubCore.lastbuildstate".
+     1>Done Building Project "C:\gamedev\SC_PRO_Beta_2.6\VGD128_Week9.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:22.73

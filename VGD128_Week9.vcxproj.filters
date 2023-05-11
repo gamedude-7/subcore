@@ -1,0 +1,1028 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx</Extensions>
+    </Filter>
+    <Filter Include="FrameCounter">
+      <UniqueIdentifier>{6fe0cbe8-990c-4722-b180-ab7103a552f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Submarine">
+      <UniqueIdentifier>{0a68d569-11a2-4274-b75e-e1489ae1e377}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sprite">
+      <UniqueIdentifier>{97d55698-8011-417c-866d-54346e19a470}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Collision Detection">
+      <UniqueIdentifier>{f6e9b536-e4fb-4bad-9466-3f48f0ba304a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Definitions">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Particle">
+      <UniqueIdentifier>{5b8f9054-1c2b-456d-89cc-cac5778660cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SubCoreMap">
+      <UniqueIdentifier>{5afcc50b-e586-4b32-b9a2-0de157639c2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Flashlight">
+      <UniqueIdentifier>{949381a3-3c40-4fd2-a4fb-36d29940e794}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SubMotion">
+      <UniqueIdentifier>{13104354-e707-4849-9471-cf3df0eb453a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Audio">
+      <UniqueIdentifier>{c560f93b-3e5f-4b81-bb8a-76a398c225c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SubCoreGame">
+      <UniqueIdentifier>{6967f9ca-b726-44e8-a22e-9fce10345438}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDLMenu">
+      <UniqueIdentifier>{7a58238a-bc96-4218-b75f-1dec5e9f1082}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDL_FFMovie">
+      <UniqueIdentifier>{bf3f4bc7-e10b-4ada-85fc-1d828f042885}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDLFont">
+      <UniqueIdentifier>{2fdaeb19-7e29-4152-a9e8-2ff13055774d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SubCoreHUD">
+      <UniqueIdentifier>{e56396bf-d939-4346-925e-2dd75fb3a864}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SDLSlide">
+      <UniqueIdentifier>{e516ab31-f954-4aee-adc9-c7b3fb63e96c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SubWeapons">
+      <UniqueIdentifier>{e11f9bc2-6b71-45c9-a1c3-b04e9fab50d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Currents">
+      <UniqueIdentifier>{b1b349f6-bed6-4875-861d-cb6cbc84403a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Main">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="NPCTracker">
+      <UniqueIdentifier>{7cebc1c1-646a-489d-a57a-3db1d6c18095}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pathfinding">
+      <UniqueIdentifier>{462357e3-f92a-430e-8007-b02a74da0212}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ChatSystem">
+      <UniqueIdentifier>{8e3ab12a-9024-446a-92c3-5e1a19d6afe0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MiniMap">
+      <UniqueIdentifier>{92a8b301-0b27-4e9d-9c48-f72d4c4f6ad6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Images">
+      <UniqueIdentifier>{3ccbd3b5-d960-43ea-87e0-6d848a772c3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sound">
+      <UniqueIdentifier>{e28cdc8e-1497-4a92-b5a5-46ec578eb1ef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Movies">
+      <UniqueIdentifier>{b9f04c28-db6c-4a56-8872-cb4cc84b82eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FCLFiles">
+      <UniqueIdentifier>{8955f29d-3fb9-4da2-adae-1df1b8d481d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DLLs">
+      <UniqueIdentifier>{4e3d496a-d3b7-4555-9d29-815b9c21e603}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Maps">
+      <UniqueIdentifier>{7ac9e97a-2618-410f-821c-5c18dea822dc}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="framecounter.cpp">
+      <Filter>FrameCounter</Filter>
+    </ClCompile>
+    <ClCompile Include="Sprite.cpp">
+      <Filter>Sprite</Filter>
+    </ClCompile>
+    <ClCompile Include="Particle.cpp">
+      <Filter>Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>Sprite</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionDetection.cpp">
+      <Filter>Collision Detection</Filter>
+    </ClCompile>
+    <ClCompile Include="subcoremap.cpp">
+      <Filter>SubCoreMap</Filter>
+    </ClCompile>
+    <ClCompile Include="flashlight.cpp">
+      <Filter>Flashlight</Filter>
+    </ClCompile>
+    <ClCompile Include="submotion.cpp">
+      <Filter>SubMotion</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
+    <ClCompile Include="sdlffmovie.cpp">
+      <Filter>SDL_FFMovie</Filter>
+    </ClCompile>
+    <ClCompile Include="sdlmusic.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="sdlsound.cpp">
+      <Filter>Audio</Filter>
+    </ClCompile>
+    <ClCompile Include="menu.cpp">
+      <Filter>SDLMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="sdlfont.cpp">
+      <Filter>SDLFont</Filter>
+    </ClCompile>
+    <ClCompile Include="SubCoreHUD.cpp">
+      <Filter>SubCoreHUD</Filter>
+    </ClCompile>
+    <ClCompile Include="SubCoreMiniMap.cpp">
+      <Filter>SubCoreHUD</Filter>
+    </ClCompile>
+    <ClCompile Include="sdlslide.cpp">
+      <Filter>SDLSlide</Filter>
+    </ClCompile>
+    <ClCompile Include="subWeapons.cpp">
+      <Filter>SubWeapons</Filter>
+    </ClCompile>
+    <ClCompile Include="current.cpp">
+      <Filter>Currents</Filter>
+    </ClCompile>
+    <ClCompile Include="Items.cpp">
+      <Filter>Sprite</Filter>
+    </ClCompile>
+    <ClCompile Include="Submarine.cpp">
+      <Filter>Submarine</Filter>
+    </ClCompile>
+    <ClCompile Include="NPCTracker.cpp">
+      <Filter>NPCTracker</Filter>
+    </ClCompile>
+    <ClCompile Include="collider.cpp">
+      <Filter>Collision Detection</Filter>
+    </ClCompile>
+    <ClCompile Include="AStar.cpp">
+      <Filter>Pathfinding</Filter>
+    </ClCompile>
+    <ClCompile Include="ChatSystem.cpp">
+      <Filter>ChatSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="MiniMap.cpp">
+      <Filter>MiniMap</Filter>
+    </ClCompile>
+    <ClCompile Include="subcoregame.cpp">
+      <Filter>SubCoreGame</Filter>
+    </ClCompile>
+    <ClCompile Include="sdlmovie.cpp">
+      <Filter>SDL_FFMovie</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Definitions.h">
+      <Filter>Definitions</Filter>
+    </ClInclude>
+    <ClInclude Include="framecounter.h">
+      <Filter>FrameCounter</Filter>
+    </ClInclude>
+    <ClInclude Include="Sprite.h">
+      <Filter>Sprite</Filter>
+    </ClInclude>
+    <ClInclude Include="Particle.h">
+      <Filter>Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>Sprite</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionDetection.h">
+      <Filter>Collision Detection</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugEngine.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="subcoremap.h">
+      <Filter>SubCoreMap</Filter>
+    </ClInclude>
+    <ClInclude Include="flashlight.h">
+      <Filter>Flashlight</Filter>
+    </ClInclude>
+    <ClInclude Include="submotion.h">
+      <Filter>SubMotion</Filter>
+    </ClInclude>
+    <ClInclude Include="subcoregame.h">
+      <Filter>SubCoreGame</Filter>
+    </ClInclude>
+    <ClInclude Include="sdlffmovie.h">
+      <Filter>SDL_FFMovie</Filter>
+    </ClInclude>
+    <ClInclude Include="sdlmusic.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="sdlsound.h">
+      <Filter>Audio</Filter>
+    </ClInclude>
+    <ClInclude Include="menu.h">
+      <Filter>SDLMenu</Filter>
+    </ClInclude>
+    <ClInclude Include="main.h">
+      <Filter>Main</Filter>
+    </ClInclude>
+    <ClInclude Include="sdlfont.h">
+      <Filter>SDLFont</Filter>
+    </ClInclude>
+    <ClInclude Include="SubCoreHUD.h">
+      <Filter>SubCoreHUD</Filter>
+    </ClInclude>
+    <ClInclude Include="SubCoreMiniMap.h">
+      <Filter>SubCoreHUD</Filter>
+    </ClInclude>
+    <ClInclude Include="sdlslide.h">
+      <Filter>SDLSlide</Filter>
+    </ClInclude>
+    <ClInclude Include="subWeapons.h">
+      <Filter>SubWeapons</Filter>
+    </ClInclude>
+    <ClInclude Include="current.h">
+      <Filter>Currents</Filter>
+    </ClInclude>
+    <ClInclude Include="Items.h">
+      <Filter>Sprite</Filter>
+    </ClInclude>
+    <ClInclude Include="AStar.h">
+      <Filter>Pathfinding</Filter>
+    </ClInclude>
+    <ClInclude Include="UndirectedGraph.h">
+      <Filter>Pathfinding</Filter>
+    </ClInclude>
+    <ClInclude Include="Submarine.h">
+      <Filter>Submarine</Filter>
+    </ClInclude>
+    <ClInclude Include="NPCTracker.h">
+      <Filter>NPCTracker</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector2D.h">
+      <Filter>Definitions</Filter>
+    </ClInclude>
+    <ClInclude Include="collider.h">
+      <Filter>Collision Detection</Filter>
+    </ClInclude>
+    <ClInclude Include="ChatSystem.h">
+      <Filter>ChatSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="MiniMap.h">
+      <Filter>MiniMap</Filter>
+    </ClInclude>
+    <ClInclude Include="sdlmovie.h">
+      <Filter>SDL_FFMovie</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\ANGLER.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\bubble.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Coreshaft.scmp">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\cross.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\dot.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\DRONE.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ElectricEel.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\JELLY.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\laser frame table.ods">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\laser_indices.jpg">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\laser_indices2.jpg">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\laserdrill.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\LevelBackground.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\mapregion.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\New Text Document.txt">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\plasmaball.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\player_start.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\rock.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\rock1.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\rock2.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\rock3.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Civilian.PNG">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_CrystleDeposit.PNG">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_ElectricEelspritesheet.PNG">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_HpPack.PNG">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Hud_Civilian.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Hud_Crystal.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Hud_Fish.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Hud_Generator.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Hud_LaserDrill.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Hud_Ore.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Hud_Sign.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_HudPowerBar.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Minespritesheet.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Minespritesheet.psd">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_OreDeposit.PNG">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_PirateShip.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_PixelHypeLogo.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_PlasmaBall.PNG">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_RaySprite.PNG">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_SonicBoom.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_Sprite_SonicBoom Info.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_ART_StingRay.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_CIN_Opening.mpeg">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_CoreShaft_BackGround.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_CoreShaft_ForeGround.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_CoreShaft_MidGround.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_fish.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_FnlBsGunTurns_delete.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_HudLaser.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_HudSonic.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_Laser-01.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_Pulse-01.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_SubExplosion.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_SubTurns_V2.PNG">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_SPRITE_Turret.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\sonic_boom_ref.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\spark.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\sub.ico">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\surge.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Sounds\collision4.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\CoreShaft_TNL_FNL.mp3">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\Deepsville_TNL_FNL2.mp3">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\laser.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\ProcessingFacility_TNL_FNL.mp3">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_AnglerDeath.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_Boost.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_Bubblevent.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_Electricity.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_EnemyDeath.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_GlassBreak.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_Impact.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_ItemAcquired.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_PirateShipEngine.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_RocksFalling.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_Scan.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_SFX_UnderwaterExplosion_16bit.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_ShipCreaking.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_SonicCannon.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_TNL_DeepCave.mp3">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_AUD_TNL_UnderReef.mp3">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_SFX_Coin.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_SFX_HEAL.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\SC_SFX_SONAR.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Sounds\Shadowreef_TNL_FNL.mp3">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="Movies\SC_CIN_Final.mpeg">
+      <Filter>Movies</Filter>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_CoreShaft.mpeg">
+      <Filter>Movies</Filter>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_DeepCave.mpeg">
+      <Filter>Movies</Filter>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_Forest.mpeg">
+      <Filter>Movies</Filter>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_ProcessingFacility.mpeg">
+      <Filter>Movies</Filter>
+    </None>
+    <None Include="Movies\SC_CIN_Loading_ShadowReef.mpeg">
+      <Filter>Movies</Filter>
+    </None>
+    <None Include="Movies\SC_CIN_Opening.mpeg">
+      <Filter>Movies</Filter>
+    </None>
+    <None Include="ElectricEel.fcl">
+      <Filter>FCLFiles</Filter>
+    </None>
+    <None Include="Roamingdrone.fcl">
+      <Filter>FCLFiles</Filter>
+    </None>
+    <None Include="StingRay.fcl">
+      <Filter>FCLFiles</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_CoreShaft.scmp">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_CoreShaft_BackGround.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_CoreShaft_Forground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_CoreShaft_MidGround.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepCave.scmp">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepCave_Background.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepCave_Forground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepCave_Midground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_Deepsville.scmp">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepsVille_Background.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepsVille_Forground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_DeepsVille_Midground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_Forest_Background.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_Forest_Forground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_Forest_Midground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_Forrest.scmp">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_ProcessingFacility.scmp">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_ProcessingFacility_Forground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_ProcessingFacility_Midground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_ShadowReef.scmp">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_ShadowReef_Background.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_ShadowReef_Midground.png">
+      <Filter>Maps</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_000.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_015.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_030.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_045.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_060.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_075.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_090.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_105.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_120.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_135.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_150.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_165.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_180.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_195.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_210.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_225.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_240.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_255.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_270.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_285.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_300.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_315.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_330.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLight_345.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightCenter.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightDown.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightLeft.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightRight.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\FlashLight\SC_SPRITE_FlashLightUp.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_CoreShaft_Map.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_DeepCave_Map.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_DeepsVille_Map.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_Forest_Map.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_ProcessingFacility_Map.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Maps\SC_ART_MapsMenu_ShadowReef_Map.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_CoreShaft_Missions.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_DeepCave_Missions.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_DeepsVille_Missions.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_Forest_Missions.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_ProcessingFacility_Missions.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\MScreenAssets\Missions\SC_ART_MapsMenu_ShadowReef_Missions.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_ART_MScreen_Background.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_EXIT_COLD.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_EXIT_HOT.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_EXTRA_COLD.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_EXTRA_HOT.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_MAINMENU_COLD.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_MAINMENU_HOT.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_RESTART_COLD.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_RESTART_HOT.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_RESUME_COLD.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_RESUME_HOT.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_START_COLD.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_BTN_START_HOT.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_MNU_GameBakcground.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Menus\SC_MNU_TitleBakcground.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels1.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels2.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels3.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels4.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels5.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels6.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels7.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels8.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels9.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels10.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels11.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels12.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels13.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission1\SC_ART_ChatPannels14.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\mission2\SC_ART_ChatPannels1.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\mission2\SC_ART_ChatPannels2.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\mission2\SC_ART_ChatPannels3.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\mission2\SC_ART_ChatPannels4.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels1.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels2.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels3.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels4.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission3\SC_ART_ChatPannels5.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission4\SC_ART_ChatPannels1.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission4\SC_ART_ChatPannels2.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission4\SC_ART_ChatPannels3.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission4\SC_ART_ChatPannels4.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission5\SC_ART_ChatPannels1.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission5\SC_ART_ChatPannels2.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels1.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels2.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels3.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels4.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels5.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels6.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\Mission6\SC_ART_ChatPannels7.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\SC_ART_Deepsville_powernode.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\SC_ART_Deepsville_signL.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\SC_ART_Deepsville_signR.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\SC_ART_sign.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\VGDc_SC_ART_GateFullClosed_damaged.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\VGDc_SC_ART_Gateopen_1.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\SC_LEVEL_DeepsVille_FNL_Sprits\VGDc_SC_ART_Gateopen_2.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_01.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_02.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_03.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_04.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_05.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_06.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_07.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_08.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="Images\ScreenCracks\SC_SPRITE_HudCrack_09.png">
+      <Filter>Images</Filter>
+    </None>
+    <None Include="avcodec-52.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="avformat-52.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="avutil-49.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="jpeg.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="libfreetype-6.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="libogg-0.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="libpng12-0.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="libpng13.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="libtiff-3.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="libvorbis-0.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="libvorbisfile-3.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="mikmod.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="SDL.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="SDL_ffmpeg.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="SDL_image.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="SDL_mixer.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="SDL_ttf.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="smpeg.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="swscale-0.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="zlib1.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="Sounds\SC_AUDIO_Laser_CPollard_FNL.wav">
+      <Filter>Sound</Filter>
+    </None>
+    <None Include="ffllapi.dll">
+      <Filter>DLLs</Filter>
+    </None>
+    <None Include="maps\SC_LEVEL_ShadowReef_Forground.png">
+      <Filter>Maps</Filter>
+    </None>
+  </ItemGroup>
+</Project>
